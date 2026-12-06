@@ -3,6 +3,7 @@
   "owner": {
     "name": "malimalid"
   },
+  "description": "RadyoHafıza: Türkçe uzmanlık düzeyinde radyoloji eğitimi ve adaptif hafıza eklentisi.",
   "plugins": [
     {
       "name": "radyohafiza",

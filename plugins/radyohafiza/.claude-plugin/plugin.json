@@ -1,6 +1,7 @@
 {
   "name": "radyohafiza",
-  "version": "3.2.5",
+  "displayName": "RadyoHafıza",
+  "version": "3.2.6",
   "description": "Uzmanlık düzeyinde Türkçe radyoloji eğitimi, doğrulanmış görseller, vaka sınavları ve Anki–Mochi temelli adaptif hafıza.",
   "author": {
     "name": "malimalid"
