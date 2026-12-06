@@ -1,15 +1,22 @@
 # RadyoHafıza
 
-**Sürüm 3.2.5** — Türkçe uzmanlık düzeyinde radyoloji eğitimi ve adaptif hafıza sistemi. GitHub üzerinden ücretsiz indirme. Yapay zekâ platformlarının kendi kullanım koşulları ve ücretleri ayrıca geçerlidir.
+**Sürüm 3.2.6** — Türkçe uzmanlık düzeyinde radyoloji eğitimi ve adaptif hafıza sistemi. GitHub üzerinden ücretsiz indirme. Yapay zekâ platformlarının kendi kullanım koşulları ve ücretleri ayrıca geçerlidir.
 
 ## Özellikler
 - 18–20 başlıklı uzmanlık dersi, kaynak doğrulama, sekans ve ayırıcı tanı.
 - Doğrulanmış gerçek radyolojik örnekler ve etiketli öğretici şemalar (platform araçları elverdiğinde).
 - Vaka sınavları, raporlama, Anki–Mochi tarzı adaptif kartlar ve aralıklı tekrar.
-- Her kullanıcıya ait ayrı, izinli öğrenme arşivi; arşiv erişimi yoksa sohbet içi çalışma.
+- Her kullanıcıya ait ayrı, özel öğrenme arşivi: Claude'da ilk derste kullanıcının kendi hesabında otomatik oluşturulur; ChatGPT'de kullanıcının seçtiği özel Page kullanılır. Arşiv erişimi yoksa sohbet içi çalışma.
 
 ## İndirme
 [En güncel kaynak ZIP'i](https://github.com/malimalid/Radyohafiza/archive/refs/heads/main.zip) — GitHub hesabı gerekmez. Arşiv içinde eklenti `plugins/radyohafiza/` klasöründedir.
+
+## Claude (web, masaüstü, Cowork)
+1. **Customize → Plugins → Add → Add marketplace** yolunu aç ve `malimalid/Radyohafiza` yaz.
+2. Listeden **RadyoHafıza**'yı ekle ve aç.
+3. Güncellemeleri otomatik almak için marketplace'te **Sync automatically** seçeneğini aç (ya da **Check for updates** ile elle yenile).
+
+İlk derste Claude, hesabında yalnızca sana görünen "RadyoHafıza Merkezi Tekrar Arşivi" sayfasını açar; kartların ve tekrar tarihlerin orada tutulur. Beceriler `/radyohafiza:radyohafiza-egitimi` ve `/radyohafiza:radyohafiza-gorsel` adıyla görünür.
 
 ## Claude Code
 Claude Code oturumunda sırayla:
@@ -19,7 +26,7 @@ Claude Code oturumunda sırayla:
 /plugin install radyohafiza@radyohafiza-market
 ```
 
-Otomatik güncelleme için `/plugin` → Marketplaces → radyohafiza-market → Enable auto-update. Üçüncü taraf kataloglarda varsayılan olarak kapalı olabilir. Gerekirse `/reload-plugins` veya yeni oturum. Claude web/masaüstü için desteklenen özel plugin/skill yükleme seçenekleri hesabın türüne bağlıdır; bu depo resmî Claude dizininde onaylanmış değildir.
+Otomatik güncelleme için `/plugin` → Marketplaces → radyohafiza-market → Enable auto-update. Üçüncü taraf kataloglarda varsayılan olarak kapalı olabilir. Gerekirse `/reload-plugins` veya yeni oturum. Kişisel arşiv Claude'un artifact araçlarına erişebildiği ortamlarda çalışır; erişilemeyen yerde eklenti bunu bildirir ve dersi kayıt olmadan sürdürür. Bu depo resmî Claude dizininde onaylanmış değildir.
 
 ## ChatGPT / Codex
 Desteklenen Codex CLI ile kataloğu ekleyin:
