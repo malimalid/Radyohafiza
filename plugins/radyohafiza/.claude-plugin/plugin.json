@@ -1,0 +1,20 @@
+{
+  "name": "radyohafiza",
+  "version": "3.2.5",
+  "description": "Uzmanlık düzeyinde Türkçe radyoloji eğitimi, doğrulanmış görseller, vaka sınavları ve Anki–Mochi temelli adaptif hafıza.",
+  "author": {
+    "name": "malimalid"
+  },
+  "homepage": "https://github.com/malimalid/Radyohafiza",
+  "repository": "https://github.com/malimalid/Radyohafiza",
+  "keywords": [
+    "radyoloji",
+    "Radiopaedia",
+    "MR",
+    "BT",
+    "Anki",
+    "Mochi",
+    "flashcards",
+    "aralıklı tekrar"
+  ]
+}

@@ -1,2 +1,43 @@
-# Radyohafiza
-Türkçe uzmanlık düzeyinde radyoloji eğitimi ve adaptif hafıza sistemi. Visibility: Public
+# RadyoHafıza
+
+**Sürüm 3.2.5** — Türkçe uzmanlık düzeyinde radyoloji eğitimi ve adaptif hafıza sistemi. GitHub üzerinden ücretsiz indirme. Yapay zekâ platformlarının kendi kullanım koşulları ve ücretleri ayrıca geçerlidir.
+
+## Özellikler
+- 18–20 başlıklı uzmanlık dersi, kaynak doğrulama, sekans ve ayırıcı tanı.
+- Doğrulanmış gerçek radyolojik örnekler ve etiketli öğretici şemalar (platform araçları elverdiğinde).
+- Vaka sınavları, raporlama, Anki–Mochi tarzı adaptif kartlar ve aralıklı tekrar.
+- Her kullanıcıya ait ayrı, izinli öğrenme arşivi; arşiv erişimi yoksa sohbet içi çalışma.
+
+## İndirme
+[En güncel kaynak ZIP'i](https://github.com/malimalid/Radyohafiza/archive/refs/heads/main.zip) — GitHub hesabı gerekmez. Arşiv içinde eklenti `plugins/radyohafiza/` klasöründedir.
+
+## Claude Code
+Claude Code oturumunda sırayla:
+
+```
+/plugin marketplace add malimalid/Radyohafiza
+/plugin install radyohafiza@radyohafiza-market
+```
+
+Otomatik güncelleme için `/plugin` → Marketplaces → radyohafiza-market → Enable auto-update. Üçüncü taraf kataloglarda varsayılan olarak kapalı olabilir. Gerekirse `/reload-plugins` veya yeni oturum. Claude web/masaüstü için desteklenen özel plugin/skill yükleme seçenekleri hesabın türüne bağlıdır; bu depo resmî Claude dizininde onaylanmış değildir.
+
+## ChatGPT / Codex
+Desteklenen Codex CLI ile kataloğu ekleyin:
+
+```sh
+codex plugin marketplace add malimalid/Radyohafiza
+```
+
+Ardından ChatGPT masaüstü uygulamasındaki Plugins Directory'de kataloğu seçip eklentiyi kurun. Yerel katalog yenilemesi: `codex plugin marketplace upgrade radyohafiza-market` ve gerektiğinde uygulamayı yeniden başlatın. Desteklenen çalışma alanı yöneticileri GitHub marketplace içe aktarma ve senkronizasyon seçeneklerini kullanabilir. Bireysel ChatGPT web/mobil hesabında GitHub'dan otomatik kurulum ve güncelleme garanti edilmez. Resmî Plugins Directory yayını ayrı inceleme gerektirir.
+
+## Güncellemeler
+Bakımcı her yeni dağıtımda VERSION ve üç plugin.json dosyasının sürümünü birlikte yükseltmeli, CHANGELOG.md'yi güncellemeli ve değişiklikleri main dalına göndermelidir. Claude Code otomatik güncelleme açık olduğunda katalogdan yeni sürümü alır. ChatGPT çalışma alanı senkronizasyonu veya yerel katalog yenilemesi platform tarafından yönetilir. Elle indirilen kopyalar otomatik güncellenmez; yeni ZIP indirilir. Kullanıcı arşivleri eklenti dosyalarından ayrı tutulur. Kurulum ve otomatik güncelleme henüz gerçek istemcilerde uçtan uca doğrulanmamıştır.
+
+## Gizlilik ve tıbbi kapsam
+Hasta kimliği, kişisel sağlık bilgisi veya kişisel öğrenme arşivi GitHub'a gönderilmez. Kalıcı kişisel arşiv ancak kullanıcının izin verdiği ve platformun desteklediği özel bir hedefte tutulur. Kaynaklar, görseller ve klinik bilgiler erişim ve telif koşulları çerçevesinde kullanılır. Eğitim amaçlıdır; klinik karar ve uzman değerlendirmesinin yerini tutmaz. Eklenti kendi başına veri toplayan bir sunucu veya otomatik kod çalıştıran güncelleyici içermez.
+
+## Kullanım örneği
+“Glioblastoma: tam uzmanlık dersi ve görsel ayırıcı tanı.” veya “Bana beyin MR görüntüleme vaka sınavı yap.”
+
+## Haklar
+Ücretsiz indirmeye sunulmuştur. Yeniden dağıtım, değiştirme ve ticari kullanım için ayrıca lisans verilmiş değildir.

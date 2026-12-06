@@ -1,0 +1,13 @@
+{
+  "name": "radyohafiza-market",
+  "owner": {
+    "name": "malimalid"
+  },
+  "plugins": [
+    {
+      "name": "radyohafiza",
+      "source": "./plugins/radyohafiza",
+      "description": "Uzmanlık düzeyinde Türkçe radyoloji eğitimi, doğrulanmış görseller, vaka sınavları ve Anki–Mochi temelli adaptif hafıza."
+    }
+  ]
+}

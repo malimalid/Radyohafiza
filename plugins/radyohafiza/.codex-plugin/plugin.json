@@ -1,0 +1,30 @@
+{
+  "interface": {
+    "displayName": "RadyoHafıza",
+    "shortDescription": "Radyoloji ve adaptif öğrenme",
+    "longDescription": "V3.0 radyoloji eğitim protokolü ve V3.1 adaptif öğrenme modülü: kaynak doğrulamalı araştırma, gerçek görüntüler, ayırıcı tanı, raporlama, vaka sınavları, kompakt bilgi kartları ve aralıklı tekrar. V3.2: izinli özel ChatGPT Page üzerinden sohbetler arası ortak tekrar arşivi ve 3+5 kart akışı. V3.2.1: kullanım bazlı kompakt tekrar, tam bilimsel cevap, isteğe bağlı Google Sheets eşitlemesi. V3.2.3: 18–20 başlıklı tam bilimsel ders. V3.2.4: sign odaklı gerçek radyolojik görüntüler ve özgün eğitsel illüstrasyonlar. V3.2.5: kullanıcıya özel arşiv ve platform destekli sürüm yönetimi.",
+    "defaultPrompt": "Gönderdiğim radyoloji konusunu tam bilimsel kapsamıyla öğret; hastalık adı veya makale bağlantısında 18–20 başlıklı uzmanlık dersini varsayılan olarak sun, ortak arşivi kontrol et, ana cevabı kısaltmadan sonda kompakt aralıklı tekrar sun. Her eğitimde radyoloji-egitimi ve gorsel-radyoloji V3.2.4 becerilerini birlikte uygula; doğrulanmış gerçek radyolojik panelleri ve özgün etiketli öğretici görselleri özellikle spesifik sign, sekans ve ayırıcı tanılarda artır.",
+    "logo": "./assets/icon.svg",
+    "composerIcon": "./assets/icon.svg",
+    "developerName": "malimalid",
+    "category": "Other",
+    "capabilities": []
+  },
+  "name": "radyohafiza",
+  "version": "3.2.5",
+  "description": "Uzmanlık düzeyinde Türkçe radyoloji eğitimi, doğrulanmış görseller, vaka sınavları ve Anki–Mochi temelli adaptif hafıza.",
+  "author": {
+    "name": "malimalid"
+  },
+  "keywords": [
+    "radyoloji",
+    "Radiopaedia",
+    "MR",
+    "BT",
+    "Anki",
+    "Mochi",
+    "flashcards",
+    "aralıklı tekrar"
+  ],
+  "skills": "./skills"
+}
