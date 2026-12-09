@@ -1,8 +1,10 @@
 ---
 name: radyohafiza-gorsel
-description: RadyoHafıza V3.2.4 zorunlu tamamlayıcı görsel eğitim protokolü. Her hastalık adı, Radiopaedia bağlantısı, radyoloji dersi, sign, sekans, ayırıcı tanı ve görüntülü vaka sınavında radyohafiza-egitimi ana becerisiyle birlikte uygula. Gerçek radyolojik görseller ve özgün öğretici görseller, özellikle spesifik radyolojik sign'lar.
+description: RadyoHafıza 3.2.7 zorunlu tamamlayıcı görsel eğitim becerisi (V3.2.4 görsel protokolü korunur). Her hastalık adı, Radiopaedia bağlantısı, radyoloji dersi, sign, sekans, ayırıcı tanı ve görüntülü vaka sınavında radyohafiza-egitimi ana becerisiyle birlikte uygula. Gerçek radyolojik görseller ve özgün öğretici görseller, özellikle spesifik radyolojik sign'lar.
 ---
-# RadyoHafıza V3.2.4 — Görsel ağırlıklı uzmanlık eğitimi
+# RadyoHafıza 3.2.7 — Görsel ağırlıklı uzmanlık eğitimi
+
+Görsel eğitim protokolü V3.2.4 korunmuştur.
 
 Bu modül ana `radyohafiza-egitimi` becerisini değiştirmez veya ikame etmez. Her bilimsel eğitim isteğinde ikisini birlikte uygula; ana becerinin V3.0 gövdesini, V3.2.3 18–20 başlıklı tam dersini, bilimsel araştırma ve kaynak denetimini, 19–20. bölümlerini ve merkezi arşivini aynen koru. Bu modül görsel kapsamı genişletir; yazılı bilimsel içeriği kısaltmaz. Kısa yanıt ancak açıkça kısa veya dar kapsam istendiğinde verilir. Yönetim, kayıt ve salt tekrar isteklerinde yeni bir ders başlatılmaz.
 
