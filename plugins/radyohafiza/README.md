@@ -37,6 +37,6 @@ Eğitim amaçlıdır; klinik karar, tanı veya uzman değerlendirmesinin yerini 
 
 ## Lisans
 
-Ücretsiz kişisel ve eğitim amaçlı kullanım. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
+Ücretsiz kişisel ve eğitim amaçlı kullanım. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın. Gizlilik: [PRIVACY.md](PRIVACY.md). Destek ve geri bildirim: https://github.com/malimalid/Radyohafiza/issues
 
 Kaynak ve sürüm geçmişi: https://github.com/malimalid/Radyohafiza

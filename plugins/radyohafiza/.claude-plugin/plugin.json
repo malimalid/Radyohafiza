@@ -8,6 +8,10 @@
   },
   "homepage": "https://github.com/malimalid/Radyohafiza",
   "repository": "https://github.com/malimalid/Radyohafiza",
+  "privacyPolicyUrl": "https://github.com/malimalid/Radyohafiza/blob/main/plugins/radyohafiza/PRIVACY.md",
+  "supportUrl": "https://github.com/malimalid/Radyohafiza/issues",
+  "documentationUrl": "https://github.com/malimalid/Radyohafiza/blob/main/plugins/radyohafiza/README.md",
+  "termsOfServiceUrl": "https://github.com/malimalid/Radyohafiza/blob/main/plugins/radyohafiza/LICENSE",
   "keywords": [
     "radyoloji",
     "Radiopaedia",
