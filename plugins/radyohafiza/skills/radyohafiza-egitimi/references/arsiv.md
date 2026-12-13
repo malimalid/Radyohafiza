@@ -16,8 +16,8 @@ Claude artifact araçları: `list_artifacts`, `publish_files` veya `publish_vers
 
 ## 2. İlk kullanımda oluştur (yalnızca 1. adım kesin olarak hiç arşiv bulmadıysa)
 
-1. Bu becerinin `assets/arsiv.html` dosyasını oku ve değiştirmeden kullan.
-2. Yeni artifact olarak yayımla (slug verme): `publish_files` ile `as: "index.html"` ve dosyanın mutlak yolu; dosya eklenemiyorsa `publish_version` ile dosyanın tam metni. Başlık `RadyoHafıza Merkezi Tekrar Arşivi`, simge `archive`. Yeni artifact yalnızca kullanıcıya görünür.
+1. Bu becerinin `references/arsiv-sayfasi.md` dosyasını oku. İçindeki ````html çitli kod bloğunun içeriğini (çit satırları hariç) değiştirmeden, çalışma klasöründe `arsiv.html` adlı yeni bir dosyaya yaz.
+2. Yeni artifact olarak yayımla (slug verme): `publish_files` ile `as: "index.html"` ve 1. adımda yazdığın `arsiv.html` dosyasının mutlak yolu; dosya yazılamıyor veya eklenemiyorsa `publish_version` ile kod bloğunun tam metni. Başlık `RadyoHafıza Merkezi Tekrar Arşivi`, simge `archive`. Yeni artifact yalnızca kullanıcıya görünür.
 3. `declare_capabilities`: `base_version` yayım sonucundaki sürüm; `capabilities`:
    `{"db":{"rules":[{"path":"","read":"view","write":"owner"}]},"user":{}}`
 4. `db_write` ile `meta/archive` belgesini `set` et:

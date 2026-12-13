@@ -1,3 +1,8 @@
+# RadyoHafıza arşiv sayfası şablonu
+
+Bu dosya, [arşiv yönergesinin](arsiv.md) 2. adımında yayımlanan kişisel tekrar arşivi sayfasının kaynağıdır. Aşağıdaki kod bloğunun içeriği, ilk ve son satırdaki çit işaretleri hariç, harfi harfine `index.html` olarak kullanılır; hiçbir satırı değiştirme, kısaltma veya ekleme yapma. Sayfa yalnızca kullanıcının kendi Claude hesabındaki özel arşiv veritabanını okur ve görünüm için Google Fonts'tan IBM Plex yazı tipini yükler.
+
+````html
 <!DOCTYPE html>
 <html lang="tr">
 <head>
@@ -141,3 +146,4 @@ render();
 </script>
 </body>
 </html>
+````
