@@ -1,5 +1,10 @@
 # Sürüm geçmişi
 
+## 3.2.7 — Claude eklenti dizini hazırlığı
+- Eklenti klasörüne dizin listesi için `README.md` eklendi: eklentinin yaptığı her şey (web araması, kullanıcıya özel arşiv, Google Fonts, isteğe bağlı Sheets yedeği), gizlilik ve tıbbi kapsam uyarısı.
+- Eklenti klasörüne `LICENSE` eklendi: ücretsiz kişisel ve eğitim amaçlı kullanım; izinsiz yeniden dağıtım ve ticari kullanım yok.
+- Eğitim içeriği ve beceriler değişmedi.
+
 ## 3.2.6 — Claude uyumu: kişisel arşiv ve beceri adları
 - Claude'da her kullanıcıya, ilk eğitim kullanımında kendi hesabında otomatik oluşturulan özel tekrar arşivi (Claude artifact veritabanı: `cards`, `assessments`, `meta/archive`). Arşiv bulma/oluşturma yönergesi `references/arsiv.md`, arşiv sayfası şablonu `assets/arsiv.html`.
 - ChatGPT'de kullanıcının kendi seçtiği özel ChatGPT Page arşivi aynı RH-CARD/RH-ASSESS alanlarıyla korunur.

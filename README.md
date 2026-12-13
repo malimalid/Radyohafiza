@@ -1,6 +1,6 @@
 # RadyoHafıza
 
-**Sürüm 3.2.6** — Türkçe uzmanlık düzeyinde radyoloji eğitimi ve adaptif hafıza sistemi. GitHub üzerinden ücretsiz indirme. Yapay zekâ platformlarının kendi kullanım koşulları ve ücretleri ayrıca geçerlidir.
+**Sürüm 3.2.7** — Türkçe uzmanlık düzeyinde radyoloji eğitimi ve adaptif hafıza sistemi. GitHub üzerinden ücretsiz indirme. Yapay zekâ platformlarının kendi kullanım koşulları ve ücretleri ayrıca geçerlidir.
 
 ## Özellikler
 - 18–20 başlıklı uzmanlık dersi, kaynak doğrulama, sekans ve ayırıcı tanı.
@@ -47,4 +47,4 @@ Hasta kimliği, kişisel sağlık bilgisi veya kişisel öğrenme arşivi GitHub
 “Glioblastoma: tam uzmanlık dersi ve görsel ayırıcı tanı.” veya “Bana beyin MR görüntüleme vaka sınavı yap.”
 
 ## Haklar
-Ücretsiz indirmeye sunulmuştur. Yeniden dağıtım, değiştirme ve ticari kullanım için ayrıca lisans verilmiş değildir.
+Ücretsiz kişisel ve eğitim amaçlı kullanım; izinsiz yeniden dağıtım, değiştirilmiş sürüm dağıtımı ve ticari kullanım yoktur. Ayrıntılar: [LICENSE](plugins/radyohafiza/LICENSE).

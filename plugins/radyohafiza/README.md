@@ -1,0 +1,42 @@
+# RadyoHafıza
+
+Türkçe, uzmanlık düzeyinde radyoloji eğitimi ve adaptif hafıza eklentisi. Bir hastalık adı, radyolojik sign, sekans, sınıflama ya da Radiopaedia veya başka bir makale bağlantısı gönderdiğinizde Claude bu konuyu 18–20 ana başlıklı kapsamlı bir derse dönüştürür. Ders; kaynak doğrulamalı araştırma, gerçek radyolojik görüntüler, etiketli öğretici şemalar, ayırıcı tanı, raporlama ipuçları ve vaka temelli sınavlar içerir. Ardından Anki–Mochi tarzı kompakt kartlarla aralıklı tekrar sunar.
+
+*English summary: RadyoHafıza is a Turkish-language radiology teaching plugin for residents. Send a disease name, sign, sequence, classification or article link and Claude builds a full lesson with verified real images, labelled diagrams, differential diagnosis, case quizzes and spaced-repetition flashcards kept in the user's own private archive.*
+
+## Beceriler
+
+- **radyohafiza-egitimi**: Ana ders, vaka sınavı, kartlar ve aralıklı tekrar.
+- **radyohafiza-gorsel**: Ana beceriyle birlikte çalışan görsel eğitim protokolü (gerçek görüntüler ve özgün öğretici görseller).
+
+## Kurulum
+
+Claude web, masaüstü ve mobil: Customize → Plugins bölümünden RadyoHafıza'yı ekleyin. Claude Code:
+
+```
+/plugin install radyohafiza --marketplace malimalid/Radyohafiza
+```
+
+## Kullanım örneği
+
+- "Glioblastoma: tam uzmanlık dersi ve görsel ayırıcı tanı."
+- "Bana beyin MR vaka sınavı yap."
+- "Tekrar zamanı gelen kartlarımı sor."
+
+## Eklentinin yaptığı her şey
+
+- **Web araması ve sayfa okuma:** Ders hazırlarken Claude'un kendi arama araçlarıyla Radiopaedia, RadioGraphics, AJR, AJNR, PubMed gibi herkese açık kaynakları arar ve okur. Kullanıcının bilgisi bu aramalara eklenmez.
+- **Kişisel tekrar arşivi:** İlk eğitim kullanımında, kullanıcının kendi Claude hesabında yalnızca ona görünen "RadyoHafıza Merkezi Tekrar Arşivi" adlı özel bir artifact sayfası ve veritabanı oluşturur. Kartlar ve tekrar tarihleri yalnızca orada tutulur. Başka bir kullanıcının veya geliştiricinin arşivine erişilmez; veriler GitHub'a ya da üçüncü bir sunucuya gönderilmez. Arşiv araçları yoksa ders kayıt yapılmadan sohbet içinde sürer.
+- **Arşiv sayfası yazı tipi:** Arşiv sayfası görünüm için Google Fonts'tan (fonts.googleapis.com) IBM Plex yazı tipini yükler. Bu istek arşiv içeriği taşımaz.
+- **İsteğe bağlı Google Sheets yedeği:** Yalnızca kullanıcı açıkça isterse ve Google Drive bağlantısı zaten kuruluysa, kartların kullanıcının kendi Sheets dosyasına tek yönlü yedeği alınır.
+- Eklenti kod çalıştıran hook, MCP sunucusu, betik veya otomatik güncelleyici içermez; yalnızca beceri metinleri ve bir arşiv sayfası şablonundan oluşur.
+
+## Gizlilik ve tıbbi kapsam
+
+Eğitim amaçlıdır; klinik karar, tanı veya uzman değerlendirmesinin yerini tutmaz. Hasta kimliği ve kişisel sağlık bilgisi arşive kaydedilmez; görüntü paylaşırken kimlik bilgilerini kaldırın. Görseller ve kaynaklar özgün yayıncılarının erişim ve telif koşullarına tabidir ve bağlantılarıyla gösterilir.
+
+## Lisans
+
+Ücretsiz kişisel ve eğitim amaçlı kullanım. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
+
+Kaynak ve sürüm geçmişi: https://github.com/malimalid/Radyohafiza
