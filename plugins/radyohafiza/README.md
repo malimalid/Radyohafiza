@@ -4,6 +4,8 @@ Türkçe, uzmanlık düzeyinde radyoloji eğitimi ve adaptif hafıza eklentisi. 
 
 *English summary: RadyoHafıza is a Turkish-language radiology teaching plugin for residents. Send a disease name, sign, sequence, classification or article link and Claude builds a full lesson with verified real images, labelled diagrams, differential diagnosis, case quizzes and spaced-repetition flashcards kept in the user's own private archive.*
 
+V3.2.8: Görüntü yorumlamaya uygun sınavlarda yeni görüntüler hedeflenir. Geçmiş konuların bağımsız envanteri, önceki sorular ve gerçek sınav yanlışları karma sınavı yönlendirir; kartların öz değerlendirmeleri ve vadeleri sınav seçimini etkilemez.
+
 ## Beceriler
 
 - **radyohafiza-egitimi**: Ana ders, vaka sınavı, kartlar ve aralıklı tekrar.
@@ -26,7 +28,7 @@ Claude web, masaüstü ve mobil: Customize → Plugins bölümünden RadyoHafız
 ## Eklentinin yaptığı her şey
 
 - **Web araması ve sayfa okuma:** Ders hazırlarken Claude'un kendi arama araçlarıyla Radiopaedia, RadioGraphics, AJR, AJNR, PubMed gibi herkese açık kaynakları arar ve okur. Kullanıcının bilgisi bu aramalara eklenmez.
-- **Kişisel tekrar arşivi:** İlk eğitim kullanımında, kullanıcının kendi Claude hesabında yalnızca ona görünen "RadyoHafıza Merkezi Tekrar Arşivi" adlı özel bir artifact sayfası ve veritabanı oluşturur. Kartlar ve tekrar tarihleri yalnızca orada tutulur. Başka bir kullanıcının veya geliştiricinin arşivine erişilmez; veriler GitHub'a ya da üçüncü bir sunucuya gönderilmez. Arşiv araçları yoksa ders kayıt yapılmadan sohbet içinde sürer.
+- **Kişisel tekrar arşivi:** İlk eğitim kullanımında, kullanıcının kendi Claude hesabında yalnızca ona görünen "RadyoHafıza Merkezi Tekrar Arşivi" adlı özel bir artifact sayfası ve veritabanı oluşturur. Kartlar ve tekrar tarihleri ayrı koleksiyonda, eğitim konusu envanteri, sunulan soru/görsel dizini ve kullanıcının kaydetmeyi seçtiği gerçek sınav sonuçları bağımsız koleksiyonlarda tutulur. ChatGPT'de kullanıcı yetkili ayrı özel Page kullanılır. Başka bir kullanıcının veya geliştiricinin arşivine erişilmez; veriler GitHub'a ya da üçüncü bir sunucuya gönderilmez. Arşiv araçları yoksa ders kayıt yapılmadan sohbet içinde sürer.
 - **Arşiv sayfası yazı tipi:** Arşiv sayfası görünüm için Google Fonts'tan (fonts.googleapis.com) IBM Plex yazı tipini yükler. Bu istek arşiv içeriği taşımaz.
 - **İsteğe bağlı Google Sheets yedeği:** Yalnızca kullanıcı açıkça isterse ve Google Drive bağlantısı zaten kuruluysa, kartların kullanıcının kendi Sheets dosyasına tek yönlü yedeği alınır.
 - Eklenti kod çalıştıran hook, MCP sunucusu, betik veya otomatik güncelleyici içermez; yalnızca beceri metinleri ve bir arşiv sayfası şablonundan oluşur.

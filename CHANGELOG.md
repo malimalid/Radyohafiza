@@ -1,5 +1,11 @@
 # Sürüm geçmişi
 
+## 3.2.8 — Görüntülü karma sınav ve bağımsız konu arşivi
+- Görüntü yorumlamaya uygun soruların en az yarısı görüntülü hedeflenir; önceki gerçek veya sentetik paneller tekrar kullanılmaz. Kaynak ve tanı yanıt sonrasında açılır.
+- Normal mini sınavda %25–40 eski eğitim konusu; önce gerçek sınav yanlışları, ardından ölçülmemiş veya uzun süredir sorulmamış konular. Aynı soru metni veya vaka tekrarlanmaz.
+- Konu envanteri, soru/görsel dizini ve nesnel sınav sonuçları kart geçmişinden bağımsızdır. Claude özel koleksiyonları ve ChatGPT kullanıcı yetkili ayrı Page yönergeleri eklendi; kişisel kayıtlar depoya konmadı.
+- Önceki Claude/Codex kurulum, gizlilik, lisans ve 18–20 başlıklı ders/3+5 kart akışı korundu. İstemci çalışma testi henüz yapılmadı.
+
 ## 3.2.7 — Claude eklenti dizini hazırlığı
 - Eklenti klasörüne dizin listesi için `README.md` eklendi: eklentinin yaptığı her şey (web araması, kullanıcıya özel arşiv, Google Fonts, isteğe bağlı Sheets yedeği), gizlilik ve tıbbi kapsam uyarısı.
 - Eklenti klasörüne `LICENSE` eklendi: ücretsiz kişisel ve eğitim amaçlı kullanım; izinsiz yeniden dağıtım ve ticari kullanım yok.
