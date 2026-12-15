@@ -13,10 +13,11 @@ V3.2.8: Görüntü yorumlamaya uygun sınavlarda yeni görüntüler hedeflenir. 
 
 ## Kurulum
 
-Claude web, masaüstü ve mobil: Customize → Plugins bölümünden RadyoHafıza'yı ekleyin. Claude Code:
+Özel kataloglara izin veren Claude hesaplarında Customize → Plugins bölümünden malimalid/Radyohafiza kataloğunu ekleyip RadyoHafıza’yı etkinleştirin. Claude Code için aşağıdaki komutları kullanın.
 
 ```
-/plugin install radyohafiza --marketplace malimalid/Radyohafiza
+/plugin marketplace add malimalid/Radyohafiza
+/plugin install radyohafiza@radyohafiza-market
 ```
 
 ## Kullanım örneği
@@ -28,7 +29,7 @@ Claude web, masaüstü ve mobil: Customize → Plugins bölümünden RadyoHafız
 ## Eklentinin yaptığı her şey
 
 - **Web araması ve sayfa okuma:** Ders hazırlarken Claude'un kendi arama araçlarıyla Radiopaedia, RadioGraphics, AJR, AJNR, PubMed gibi herkese açık kaynakları arar ve okur. Kullanıcının bilgisi bu aramalara eklenmez.
-- **Kişisel tekrar arşivi:** İlk eğitim kullanımında, kullanıcının kendi Claude hesabında yalnızca ona görünen "RadyoHafıza Merkezi Tekrar Arşivi" adlı özel bir artifact sayfası ve veritabanı oluşturur. Kartlar ve tekrar tarihleri ayrı koleksiyonda, eğitim konusu envanteri, sunulan soru/görsel dizini ve kullanıcının kaydetmeyi seçtiği gerçek sınav sonuçları bağımsız koleksiyonlarda tutulur. ChatGPT'de kullanıcı yetkili ayrı özel Page kullanılır. Başka bir kullanıcının veya geliştiricinin arşivine erişilmez; veriler GitHub'a ya da üçüncü bir sunucuya gönderilmez. Arşiv araçları yoksa ders kayıt yapılmadan sohbet içinde sürer.
+- **Kişisel tekrar arşivi:** Gerekli izinler ve araçlar varsa ilk eğitim kullanımında, kullanıcının kendi Claude hesabında yalnızca ona görünen "RadyoHafıza Merkezi Tekrar Arşivi" adlı özel bir artifact sayfası ve veritabanı bulur veya oluşturur. Kartlar ve tekrar tarihleri ayrı koleksiyonda, eğitim konusu envanteri, sunulan soru/görsel dizini ve kullanıcının kaydetmeyi seçtiği gerçek sınav sonuçları bağımsız koleksiyonlarda tutulur. ChatGPT'de kullanıcı yetkili ayrı özel Page kullanılır. Başka bir kullanıcının veya geliştiricinin arşivine erişilmez; veriler GitHub'a ya da üçüncü bir sunucuya gönderilmez. Arşiv araçları yoksa ders kayıt yapılmadan sohbet içinde sürer.
 - **Arşiv sayfası yazı tipi:** Arşiv sayfası görünüm için Google Fonts'tan (fonts.googleapis.com) IBM Plex yazı tipini yükler. Bu istek arşiv içeriği taşımaz.
 - **İsteğe bağlı Google Sheets yedeği:** Yalnızca kullanıcı açıkça isterse ve Google Drive bağlantısı zaten kuruluysa, kartların kullanıcının kendi Sheets dosyasına tek yönlü yedeği alınır.
 - Eklenti kod çalıştıran hook, MCP sunucusu, betik veya otomatik güncelleyici içermez; yalnızca beceri metinleri ve bir arşiv sayfası şablonundan oluşur.

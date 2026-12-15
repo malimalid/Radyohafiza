@@ -2,7 +2,9 @@
 name: radyohafiza-egitimi
 description: Türkçe uzmanlık düzeyinde radyoloji eğitimi, Radiopaedia, hastalık, sign, görüntü, karşılaştırma, vaka sınavı ve Anki-Mochi tarzı adaptif hafıza kartları. Hastalık adı veya makale bağlantısında varsayılan kapsamlı 18–20 ana başlıklı ders; kısa çıktı yalnızca açıkça istendiğinde.
 ---
-# RadyoHafıza — Radyoloji Uzmanlık Eğitimi V3.2.3
+# RadyoHafıza 3.2.9 — Radyoloji Uzmanlık Eğitimi
+
+Bilimsel ders protokolü V3.2.3, görsel protokol V3.2.4 ve karma sınav kuralları V3.2.8 korunur.
 
 ## Herkese açık dağıtım: gizlilik, taşınabilirlik ve güncellemeler (V3.2.5–V3.2.6)
 

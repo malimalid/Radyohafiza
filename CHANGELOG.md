@@ -1,5 +1,10 @@
 # Sürüm geçmişi
 
+## 3.2.9 — Kurulum ve beceri tutarlılığı
+- OpenAI katalog ve manifest kategorileri eşitlendi. İki başlangıç talimatından sabit paket sürümü kaldırıldı.
+- Claude ve Codex kurulum adımları, kişisel arşiv izinleri ve sabit sürüm indirme yolu açıklandı.
+- Paket başlıkları güncellendi. 3.2.8 karma sınav akışı, eğitim kuralları ve arşiv şeması korundu.
+
 ## 3.2.8 — Görüntülü karma sınav ve bağımsız konu arşivi
 - Görüntü yorumlamaya uygun soruların en az yarısı görüntülü hedeflenir; önceki gerçek veya sentetik paneller tekrar kullanılmaz. Kaynak ve tanı yanıt sonrasında açılır.
 - Normal mini sınavda %25–40 eski eğitim konusu; önce gerçek sınav yanlışları, ardından ölçülmemiş veya uzun süredir sorulmamış konular. Aynı soru metni veya vaka tekrarlanmaz.
