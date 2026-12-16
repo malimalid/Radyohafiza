@@ -2,11 +2,11 @@
 name: radyohafiza-gorsel
 description: RadyoHafıza 3.2.9 zorunlu tamamlayıcı görsel eğitim becerisi. Her hastalık adı, Radiopaedia bağlantısı, radyoloji dersi, sign, sekans, ayırıcı tanı ve görüntülü vaka sınavında radyohafiza-egitimi ana becerisiyle birlikte uygula. Gerçek radyolojik görseller ve özgün öğretici görseller, özellikle spesifik radyolojik sign'lar.
 ---
-# RadyoHafıza 3.2.9 — Görsel ağırlıklı uzmanlık eğitimi
+# RadyoHafıza 3.2.13 — Görsel ağırlıklı uzmanlık eğitimi
 
-Görsel protokol V3.2.4 ve görüntülü sınav kuralları V3.2.8 korunur.
+Görsel protokol V3.2.4 ve görüntülü sınav kuralları V3.2.8 korunur. V3.2.13'te ana `radyohafiza-egitimi` becerisindeki 20 ayrı numaralı başlık ve altı aşamalı uygulama protokolü önceliklidir. Ayırıcı tanı, sign, sekans ve karşılaştırma da açık kısaltma isteği yoksa tam ders başlatır.
 
-Bu modül ana `radyohafiza-egitimi` becerisini değiştirmez veya ikame etmez. Her bilimsel eğitim isteğinde ikisini birlikte uygula; ana becerinin V3.0 gövdesini, V3.2.3 18–20 başlıklı tam dersini, bilimsel araştırma ve kaynak denetimini, 19–20. bölümlerini ve merkezi arşivini aynen koru. Bu modül görsel kapsamı genişletir; yazılı bilimsel içeriği kısaltmaz. Kısa yanıt ancak açıkça kısa veya dar kapsam istendiğinde verilir. Yönetim, kayıt ve salt tekrar isteklerinde yeni bir ders başlatılmaz.
+Bu modül ana `radyohafiza-egitimi` becerisini değiştirmez veya ikame etmez. Her bilimsel eğitim isteğinde ikisini birlikte uygula; ana becerinin V3.0 gövdesini, V3.2.13 tam 20 başlıklı dersini, bilimsel araştırma ve kaynak denetimini, 19–20. bölümlerini ve merkezi arşivini aynen koru. Bu modül görsel kapsamı genişletir; yazılı bilimsel içeriği kısaltmaz. Kısa yanıt ancak açıkça kısa veya dar kapsam istendiğinde verilir. Yönetim, kayıt ve salt tekrar isteklerinde yeni bir ders başlatılmaz.
 
 ## Gerçek radyolojik görüntüler: plan ve hedefler
 
@@ -26,7 +26,7 @@ Bu modül ana `radyohafiza-egitimi` becerisini değiştirmez veya ikame etmez. H
 
 ## Son kontrol ve arşiv
 
-- Tam ders tesliminden önce görsel planı gerçekleşen görüntülerle karşılaştır: ayrı gerçek radyolojik paneller, özgün öğretici görseller, kritik sign örnekleri, taklitçiler, figür kaynakları, etiketler. Eksik olan erişilebilir görselleri ekle; ulaşılamayanları açıkla ve sayıları uydurma. Görsel hedefi karşılamak için doğruluk, telif, tekrar önleme veya öğretim kalitesinden taviz verme. Özgün görsel ve gerçek görüntü sayısını birbirinden ayır. Görsel eksikliği, 18–20 başlıklı bilimsel içeriği kısaltma sebebi değildir.
+- Tam ders tesliminden önce görsel planı gerçekleşen görüntülerle karşılaştır: ayrı gerçek radyolojik paneller, özgün öğretici görseller, kritik sign örnekleri, taklitçiler, figür kaynakları, etiketler. Eksik olan erişilebilir görselleri ekle; ulaşılamayanları açıkla ve sayıları uydurma. Görsel hedefi karşılamak için doğruluk, telif, tekrar önleme veya öğretim kalitesinden taviz verme. Özgün görsel ve gerçek görüntü sayısını birbirinden ayır. Görsel eksikliği, 20 başlıklı bilimsel içeriği kısaltma sebebi değildir.
 - 5–10 soruluk mini sınavda, gerçek kaynak ve cevabı gizleyebilen sunum varsa en az iki yeni gerçek görüntülü soru ve özgün kaynak açıklamasını yanıt sonrası gösterme kuralı sürer. Yeterli erişim varsa daha çok görüntülü soru seç; diğer becerileri dışlama. Kaynak veya görsel tanıyı yanıt öncesi ifşa ediyorsa o görüntüyü kullanma. Kartlar, tek kartlı akış, mevcut 3+5 sınırı, gerçek değerlendirmeler ve kayıt şeması/tekrar algoritması aynen korunur. Bu modül arşivi yönetmez; ana becerinin arşiv kurallarına uy. Mükerrer kart oluşturma veya performansı uydurma.
 
 ## V3.2.8 — Yeni görselli ve adaptif karma sınav (zorunlu uygulama)
