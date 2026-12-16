@@ -1,5 +1,11 @@
 # Sürüm geçmişi
 
+## 3.2.13 — Tam 20 başlık ve kanıta dayalı uygulama denetimi
+- Hastalık, makale, ayırıcı tanı, sign, sekans ve karşılaştırma isteklerinde 1–20 ayrı başlık zorunlu varsayılan; açık kısa/dar kapsam ve salt kart, sınav, tekrar veya yönetim istekleri istisna. Başlıklar teslim öncesi ayrı ayrı sayılır.
+- V3.2.12 altı aşamalı uygulama denetimi: gerçek akademik araştırma, panel doğrulama, bilimsel kapsam, çalışma alanı, kayıt ve son kontrol. V3.2.11 teslim yaklaşımı ve yerleşik etkileşim yoksa taşınabilir HTML çalışma ekranı eklendi.
+- Gerçek/sentetik görseller ayrılır; erişilemeyen kaynaklar ve denenmemiş arayüzler açıkça bildirilir. Gerçek yeni görselli sınav hedefleri ve bağımsız kart/konu-sınav geçmişi korunur.
+- V3.0 ana eğitim metni, platforma özgü beceri adları, Claude/Codex marketplace ve kişiye özel arşiv şemaları korundu. Özel hesap ve arşiv kimlikleri depoya taşınmadı. Temiz istemci kurulum/yükseltme testi yapılmadı.
+
 ## 3.2.9 — Kurulum ve beceri tutarlılığı
 - OpenAI katalog ve manifest kategorileri eşitlendi. İki başlangıç talimatından sabit paket sürümü kaldırıldı.
 - Claude ve Codex kurulum adımları, kişisel arşiv izinleri ve sabit sürüm indirme yolu açıklandı.
