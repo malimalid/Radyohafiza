@@ -1,11 +1,12 @@
 # RadyoHafıza
 
-**Sürüm 3.2.9** — Türkçe uzmanlık düzeyinde radyoloji eğitimi ve adaptif hafıza sistemi. GitHub üzerinden ücretsiz indirme. Yapay zekâ platformlarının kendi kullanım koşulları ve ücretleri ayrıca geçerlidir.
+**Sürüm 3.2.13** — Türkçe uzmanlık düzeyinde radyoloji eğitimi ve adaptif hafıza sistemi. GitHub üzerinden ücretsiz indirme. Yapay zekâ platformlarının kendi kullanım koşulları ve ücretleri ayrıca geçerlidir.
 
 ## Özellikler
-- 18–20 başlıklı uzmanlık dersi, kaynak doğrulama, sekans ve ayırıcı tanı.
+- Hastalık, makale, ayırıcı tanı, sign, sekans ve karşılaştırmada varsayılan tam 20 ayrı numaralı başlık; yalnız açık kısa/dar kapsam isteğinde odaklı ders.
+- Altı aşamalı uygulama protokolü: kapsam, akademik araştırma, özgün panel doğrulama, bilimsel ders, kart/sınav ve arşiv/teslim kontrolü. Kaynak ve görsel erişimi başarısızsa sınırlar açıklanır.
 - Doğrulanmış gerçek radyolojik örnekler ve etiketli öğretici şemalar (platform araçları elverdiğinde).
-- Vaka sınavları, raporlama, Anki–Mochi tarzı adaptif kartlar ve aralıklı tekrar.
+- Vaka sınavları, raporlama, Anki–Mochi tarzı adaptif kartlar ve aralıklı tekrar. Yerleşik etkileşim yoksa desteklenen ortamlarda taşınabilir HTML çalışma ekranı veya tek kart/tek soru sohbet akışı.
 - Yeni görüntülü karma sınavlar: yaklaşık %25–40 geçmiş eğitim konusu; gerçek sınav yanlışlarına öncelik. Konu/sınav kayıtları ve kart tekrarları birbirinden bağımsızdır.
 - Her kullanıcıya ait ayrı, özel öğrenme arşivi: Claude'da gerekli artifact ve veritabanı araçları erişilebiliyorsa ilk eğitim kullanımında kullanıcının kendi hesabında bulunur veya oluşturulur; ChatGPT'de kullanıcının izin verdiği özel Page veya desteklenen kişisel depolama kullanılır. Arşiv erişimi yoksa sohbet içi çalışma.
 
