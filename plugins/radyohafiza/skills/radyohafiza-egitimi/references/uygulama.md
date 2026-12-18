@@ -1,4 +1,4 @@
-# RadyoHafıza 3.3.1 • Yerel denetim ve sohbet içi gösterim
+# RadyoHafıza 3.3.2 • Yerel denetim ve sohbet içi gösterim
 
 Kurulu paketin scripts/rh.py aracını kullan. Betik otomatik tetiklenmez. Yeni ders veya yeni çalışma üretiminde başlatmayı, denetimi ve teslimi asistan yürütür. Kullanıcıya dosya hazırlatma. Yetkili bir yürütme ortamı yoksa elle denetle ve otomatik kontrolü yaptığını söyleme. Salt yönetim ve test isteğinde eğitim geçmişine yazma. Dosyalar bulut okuyucusundaysa aynı paketin aşağıdaki metinlerini eksiksiz, göreli yolları koruyarak geçici çalışma dizinine al. Her başlatmada dosya bütünlüğünü kontrol et. Eksik parçalar için sayfalama yap.
 
@@ -21,10 +21,18 @@ Kurulu paketin scripts/rh.py aracını kullan. Betik otomatik tetiklenmez. Yeni 
 
 Tüm dosyalar UTF-8. 'ders.md' son yanıtın asıl metnidir. Ana başlıkları '## 1. …' ile '## 20. …' arasında numarala. Alt başlıklarda ### kullan. Tam derste 18 rapor, 19 kaynaklar, 20 aktif hatırlama yeridir. Çalışma istenirse son bölüme yalnızca bir [[RH_WORKSPACE]] yerleştir. Kaynakları görünür atıflarla ver. Görselleri ![Nötr tanım](gorseller/01.png) biçiminde ekle. Sınavı ders sonunda tekrar yazma. Ders ve görsellerin son konumlarını doğrula.
 
+### Makale araştırma kaydı
+
+full ve focused için plan.json içinde radiopaedia dizisine her hedef için bir nesne ekle. practice muaf. Değerleri gerçekleşen incelemeye göre yaz. Betik tarama yapmaz, kayıtların tutarlılığını kontrol eder. Araştırma notlarını yanıta dökme.
+
+- target başlık veya adres, direct doğrudan deneme sonucu, sections yalnızca fiilen okunan bölümlerin adları. via alanı live, index, both, provided (kullanıcının verdiği metin), none (araştırıldı ama metin yok) veya skipped (araştırma yapılmadı, reason zorunlu). Son iki durumda sections boş liste, article yok. Sadece bağlantı verilmesi provided sayılmaz.
+- Metin varsa article, citations içinde yer alan özgün Radiopaedia makalesinin kaynak anahtarıdır. updated doğrulanmış revizyon tarihi veya unknown, complete yalnızca tüm temel bölümler okunduysa true. Eksik metin veya sonuçsuz araştırmada indexSearch, sectionSearch ve related alanlarına sorgu ve sonuçları kısa metin olarak kaydet. Kullanıcı kısıtı varsa nedenini belirt. Uydurma kayıt ekleme.
+- crosscheck bağımsız güncel kaynağın citations anahtarı, comparison karşılaştırılan iddia ve sonuçtur. Bağımsız doğrulama mümkün değilse limitation alanında açıkla ve doğrulanmamış iddiayı kullanma. Betik status değerini full, partial, none olarak hesaplar. unchecked araştırmanın yapılmadığını gösterir.
+
 'plan.json' örnek yapısı aşağıdadır. Değerleri gerçekten doğruladığın durumlara göre doldur. false ile başlayan denetim işaretlerini ancak karşılık gelen çalışma tamamlandığında true yap.
 
 ```json
-{"mode":"full","cards":true,"exam":true,"clinicalReviewed":false,"evidenceReviewed":false,"blindReviewed":false,"cardArchive":"unavailable","cardArchiveReason":"","examArchive":"unavailable","examArchiveReason":"","availableTopics":0,"previousQuestions":[],"previousImages":[],"citations":[],"figures":[],"limits":{}}
+{"mode":"full","radiopaedia":[],"cards":true,"exam":true,"clinicalReviewed":false,"evidenceReviewed":false,"blindReviewed":false,"cardArchive":"unavailable","cardArchiveReason":"","examArchive":"unavailable","examArchiveReason":"","availableTopics":0,"previousQuestions":[],"previousImages":[],"citations":[],"figures":[],"limits":{}}
 ```
 
 - mode full varsayılan, focused açık kısa veya belirli alt bölüm, practice salt kart veya sınavdır. practice için ders.md gerekmiyor. Kısıt, sadece ders, sadece kart, sadece yeni konu (newOnly) veya açık tekrar (replay) durumunda requestScope alanına kısa kapsam gerekçesi yaz. Salt ders için cards ve exam false. Salt kart veya sınavda diğerini false yap. Kullanıcının istediği farklı özel sınav akışı sabit formata uymuyorsa tercihi uygula, hangi kontrolün uygulanamadığını bildir.

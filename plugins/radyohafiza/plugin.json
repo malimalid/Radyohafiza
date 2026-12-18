@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "radyohafiza",
-  "version": "3.3.1",
+  "version": "3.3.2",
   "description": "Uzmanlık düzeyinde Türkçe radyoloji eğitimi, doğrulanmış görseller, vaka sınavları ve Anki–Mochi temelli adaptif hafıza.",
   "keywords": [
     "radyoloji",

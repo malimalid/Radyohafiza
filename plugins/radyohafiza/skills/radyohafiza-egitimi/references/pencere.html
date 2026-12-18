@@ -66,7 +66,7 @@ function draw(){
  view.innerHTML=mode==='cards'?cards():quiz();
  if(exporting){
  const obj=mode==='cards'?{cards:marks.map((v,i)=>({id:db.cards[i].id,rating:labels[v]}))}:{exam:picks.map((v,i)=>({id:db[level][i].id,skill:db[level][i].tag,correctAnswer:db[level][i].o[db[level][i].k],choice:db[level][i].o[v.answer],confidence:v.confidence,correct:v.answer===db[level][i].k}))};
- view.insertAdjacentHTML('beforeend','<label class="form-label">Kopyalanabilir sonuçlar<textarea class="form-control" readonly rows="5">'+esc(JSON.stringify({version:'3.3.1',topic:db.title,event:session+'-'+mode+'-'+(mode==='cards'?cardRound:examRound),...obj},null,2))+'</textarea></label>');
+ view.insertAdjacentHTML('beforeend','<label class="form-label">Kopyalanabilir sonuçlar<textarea class="form-control" readonly rows="5">'+esc(JSON.stringify({version:'3.3.2',topic:db.title,event:session+'-'+mode+'-'+(mode==='cards'?cardRound:examRound),...obj},null,2))+'</textarea></label>');
  }
  const img=view.querySelector('img'),canvas=view.querySelector('canvas');
  if(img){

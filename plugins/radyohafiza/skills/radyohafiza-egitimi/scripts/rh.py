@@ -7,10 +7,10 @@ try:
 except ImportError:
     Image = None
 
-VERSION = '3.3.1'
+VERSION = '3.3.2'
 ROOT = Path(__file__).resolve().parents[2]
 FILES = ['radyohafiza-egitimi/references/baslat.md', 'radyohafiza-egitimi/SKILL.md', 'radyohafiza-gorsel/SKILL.md', 'radyohafiza-egitimi/references/calisma-ekrani.md', 'radyohafiza-egitimi/references/geri-bildirim.md', 'radyohafiza-egitimi/references/pencere.html']
-HASHES = {'radyohafiza-egitimi/references/baslat.md': '8a8e5ac13050927b8964511dc468ada7626e6e7846c822f52ba93fabc9a39f7e', 'radyohafiza-egitimi/SKILL.md': '6228e13720c4b57b9372e812df2e94e0f057d00621b5ea52531f942ad454af99', 'radyohafiza-gorsel/SKILL.md': '353ee44c64565ea9865184481750b9a0526a12e21bbc1f6ae6e2a312bf4f9c40', 'radyohafiza-egitimi/references/calisma-ekrani.md': 'dafec7de2c68d83e47415bf738468e2f5663311dbc9ea4e86324a58839bdea29', 'radyohafiza-egitimi/references/geri-bildirim.md': 'b57dc32df622c05926f30503900de146792a682e19beb925516df612d593e8d8', 'radyohafiza-egitimi/references/pencere.html': '49fd0792fac20ec272f76c1d2313d978d0fd3c7473c02f642c34e9eb397a6d03'}  # release-hashes
+HASHES = {'radyohafiza-egitimi/references/baslat.md': '5f8c237624434079f70741368450fe6472c96996f47b09bdaf60c313fbd6ff61', 'radyohafiza-egitimi/SKILL.md': '8cb6d1649f004ff5b9bd2f5807a2a6800353b6f818ad2c4e3ed0d719902ec997', 'radyohafiza-gorsel/SKILL.md': '9a7c82b8a6b2f829894dcdee1f321fd5448ae436ea4100e721c5ac2f702b874b', 'radyohafiza-egitimi/references/calisma-ekrani.md': 'a31df2cc69e7f41d6db6c612f17925ff9864f460301016fc01d6c3c36acd47bf', 'radyohafiza-egitimi/references/geri-bildirim.md': 'b57dc32df622c05926f30503900de146792a682e19beb925516df612d593e8d8', 'radyohafiza-egitimi/references/pencere.html': '585954f486a969f9db3943b0a0f5c3b845d764f68bc9ca25f2687267fef6b58c'}  # release-hashes
 def sha(b): return hashlib.sha256(b).hexdigest()
 def read(p): return p.read_text(encoding='utf-8')
 def load(p): return json.loads(read(p))
@@ -89,6 +89,52 @@ def visual(base,x):
         check(link(x.get('url','')),'Görsel için özgün kaynak gerekli')
     else: fields(x,'finding','Özgün şema')
     return raw,fmt,h
+def article_access(plan,data):
+    rows=plan.get('radiopaedia')
+    check(isinstance(rows,list) and rows,'Radiopaedia araştırma kaydı eksik')
+    result=[]
+    def rp(url):
+        host=(urlsplit(url).hostname or '').lower().rstrip('.')
+        return host=='radiopaedia.org' or host.endswith('.radiopaedia.org')
+    for r in rows:
+        check(isinstance(r,dict),'Makale kaydı geçersiz')
+        fields(r,'target','Radiopaedia')
+        via=r.get('via')
+        parts=r.get('sections')
+        check(isinstance(parts,list) and all(present(x) for x in parts),'Okunan bölümleri belirt')
+        check(via in ('live','index','both','provided','none','skipped'),'Erişim yolu eksik')
+        check(bool(parts)==(via not in ('none','skipped')),'Metin ile erişim yolu çelişiyor')
+        if via=='skipped':
+            fields(r,'reason','Araştırma yapılmadı')
+            status='unchecked'
+        else:
+            if via!='provided':
+                fields(r,'direct','Doğrudan erişim')
+            if parts:
+                check(type(r.get('complete')) is bool,'Tamlık kontrolü eksik')
+                fields(r,'article updated','Makale kaynağı ve sürümü')
+                key=r['article']
+                check(key in plan['citations'],'Makale kaynakçada yok')
+                url=source(data,key)
+                check(rp(url) and urlsplit(url).path.startswith('/articles/'),'Vaka veya PDF ana makale değildir')
+                status='full' if r['complete'] else 'partial'
+            else:
+                check(not r.get('complete') and not r.get('article'),'Metinsiz makale kaynak gösterilemez')
+                status='none'
+            if status!='full' and via!='provided':
+                fields(r,'indexSearch sectionSearch related','Alternatif araştırma eksik')
+                if 'reason' in r: fields(r,'reason','Kısıt')
+        check(r.get('status',status)==status,'Erişim düzeyi okunan metinle çelişiyor')
+        key=r.get('crosscheck')
+        if key:
+            check(present(key) and key in plan['citations'] and not rp(source(data,key)),'Bağımsız kaynak gerekli')
+            fields(r,'comparison','Karşılaştırma sonucu')
+        else:
+            fields(r,'limitation','Bağımsız doğrulama eksik')
+        result.append(dict(r,status=status))
+    return result
+
+
 def audit(base,plan,data,body):
     flags=[]; counts={}; used=set(); panels=set(); previous=set(plan.get('previousImages',[]))
     def target(ok,label):
@@ -134,6 +180,10 @@ def audit(base,plan,data,body):
         check(plan.get('evidenceReviewed') is True and plan.get('clinicalReviewed') is True,'Kaynak ve klinik değerlendirme eksik')
         for k in plan['citations']: source(data,k)
         check(plan['citations'],'Bilimsel kaynak eksik')
+        counts['radiopaedia']=article_access(plan,data)
+        for row in counts['radiopaedia']:
+            if row['status']=='unchecked':flags.append('Radiopaedia • '+row['reason'])
+            if not row.get('crosscheck'):flags.append('Doğrulama • '+row['limitation'])
         check('https://' in prose or 'genui' in prose,'Görünen akademik atıf eksik')
         real=drawings=0
         placed=re.findall(r'!\[[^\]\n]*\]\(([^)\n]+)\)',prose)

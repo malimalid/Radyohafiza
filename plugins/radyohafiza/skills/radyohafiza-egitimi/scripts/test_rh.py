@@ -19,6 +19,8 @@ class Cases(unittest.TestCase):
         for i in range(2):figures[i]['panel']='|'.join(f'{i}x{j}' for j in range(5))
         self.p=dict(mode='full',evidenceReviewed=True,clinicalReviewed=True,blindReviewed=True,
                     figures=figures,cardArchive='empty',examArchive='empty',availableTopics=0,citations=['s'])
+        self.p['radiopaedia']=[dict(target='Test',via='none',sections=[],direct='Test',indexSearch='Test',
+                                    sectionSearch='Test',related='Test',crosscheck='s',comparison='Test')]
         def q(i):
             x=dict(id=f'Q{i}',s='s',q=f'Test maddesi {i}',o=['Bir','İki','Üç','Dört'],k=1,
                 why=['a','','c','d'],tag='test',lesson='test',e='test')
@@ -33,6 +35,36 @@ class Cases(unittest.TestCase):
     def runcheck(self):return rh.audit(self.base,self.p,self.d,self.body)
     def fails(self,msg):
         with self.assertRaisesRegex(ValueError,msg):self.runcheck()
+    def record(self,**changes):
+        self.d['sources']['rp']=['Test','https://radiopaedia.org/articles/example']
+        self.p['citations'].append('rp')
+        r=dict(target='Test',via='index',sections=['MRI'],complete=False,article='rp',updated='unknown',
+               direct='blocked',indexSearch='title',sectionSearch='MRI',related='case',crosscheck='s',comparison='test')
+        r.update(changes)
+        self.p['radiopaedia']=[r]
+        return rh.article_access(self.p,self.d)[0]['status']
+    def test_index_partial(self):self.assertEqual(self.record(),'partial')
+    def test_index_full(self):self.assertEqual(self.record(complete=True),'full')
+    def test_live_partial(self):self.assertEqual(self.record(via='live'),'partial')
+    def test_access_conflict(self):
+        with self.assertRaisesRegex(ValueError,'çelişiyor'):self.record(status='none')
+    def test_no_text(self):
+        self.assertEqual(self.record(via='none',sections=[],article=None),'none')
+    def test_section_search(self):
+        with self.assertRaisesRegex(ValueError,'Alternatif'):self.record(sectionSearch='')
+    def test_case_is_not_article(self):
+        self.record()
+        self.d['sources']['rp'][1]='https://radiopaedia.org/cases/example'
+        self.fails('Vaka veya PDF')
+    def test_independent(self):
+        with self.assertRaisesRegex(ValueError,'Bağımsız'):self.record(crosscheck='rp')
+    def test_no_research(self):
+        self.p['radiopaedia'][0].update(via='skipped',reason='Test')
+        self.assertEqual(self.runcheck()[0]['radiopaedia'][0]['status'],'unchecked')
+    def test_missing_record(self):
+        del self.p['radiopaedia']
+        self.fails('araştırma kaydı')
+
     def test_integrity(self):
         self.assertIn('__RH_DATA__',rh.start())
         k=rh.FILES[1];old=rh.HASHES[k]

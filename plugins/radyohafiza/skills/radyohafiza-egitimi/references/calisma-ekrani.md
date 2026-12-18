@@ -2,7 +2,7 @@
 
 Bu şablon, kart ve sınav istenen eğitimler içindir. Yalnız kart veya yalnız sınav isteğinde ilgili görünümü tek başına kullan. İzin verilmeyen kayıtlara erişme. Arşiv kimliklerini, hesap bilgilerini, ham geçmişi veya hasta kimliğini dosyaya yazma.
 
-V3.3.1 sabit şablonu. Otomatik üretimde radyohafiza-egitimi/scripts/rh.py build kullan. Yalnızca betik çalışmıyorsa HTML bloğunda __RH_DATA__ yer tutucusunu bir kez UTF-8 JSON nesnesiyle değiştir. JSON serileştiricisinden sonra bütün < karakterlerini Unicode kaçışı `\u003c` yap. İçeriği çalıştırılabilir kod olarak ekleme. Yapı şöyledir.
+V3.3.2 sabit şablonu. Otomatik üretimde radyohafiza-egitimi/scripts/rh.py build kullan. Yalnızca betik çalışmıyorsa HTML bloğunda __RH_DATA__ yer tutucusunu bir kez UTF-8 JSON nesnesiyle değiştir. JSON serileştiricisinden sonra bütün < karakterlerini Unicode kaçışı `\u003c` yap. İçeriği çalıştırılabilir kod olarak ekleme. Yapı şöyledir.
 
 - title konu adı. Sınavda genel başlık gösterilir. Görselde kind real veya schema olur. Üretici girdisinde img yerine visual alanını kılavuza göre doldur. sources nesnesinde benzersiz kaynak anahtarı başına [kısa atıf, doğrulanmış HTTPS adresi] bulunur.
 - cards dizisinde her kart için id, q (ön yüz), a (yanıt), s (kaynak anahtarı), eski kartlarda old=true. Önce geçerli vadeli kartlar, sonra beş yeni hedef.
@@ -75,8 +75,8 @@ document.addEventListener('click',e=>{
  if(a==='next'&&answers[idx]){idx++;scroll=true}
  if(a==='focus')focus=!focus;
  if(['again','hard','base'].includes(a)){turn++;if(a==='hard')test=D.hard;if(a==='base')test=D.main;idx=0;answers=[];focus=false;scroll=true}
- if(a==='cardsout')record=JSON.stringify({version:'3.3.1',event:session+'-cards-'+round,topic:D.title,cards:review.map(r=>({id:r.id,rating:['Unuttum','Zor','Hatırladım','Kolay'][r.grade]}))});
- if(a==='examout')record=JSON.stringify({version:'3.3.1',event:session+'-exam-'+turn,level:test===D.main?'main':'hard',topic:D.title,exam:answers.map((r,i)=>({id:r.id,question:test[i].q,skill:test[i].tag,correct:r.pick===test[i].k,choice:test[i].o[r.pick],correctAnswer:test[i].o[test[i].k],confidence:r.confidence}))});
+ if(a==='cardsout')record=JSON.stringify({version:'3.3.2',event:session+'-cards-'+round,topic:D.title,cards:review.map(r=>({id:r.id,rating:['Unuttum','Zor','Hatırladım','Kolay'][r.grade]}))});
+ if(a==='examout')record=JSON.stringify({version:'3.3.2',event:session+'-exam-'+turn,level:test===D.main?'main':'hard',topic:D.title,exam:answers.map((r,i)=>({id:r.id,question:test[i].q,skill:test[i].tag,correct:r.pick===test[i].k,choice:test[i].o[r.pick],correctAnswer:test[i].o[test[i].k],confidence:r.confidence}))});
  render(scroll);
  if(a.startsWith('pick'))document.querySelector('.note').scrollIntoView({block:'nearest'});
 });

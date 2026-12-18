@@ -2,9 +2,13 @@
 name: radyohafiza-egitimi
 description: Türkçe uzmanlık düzeyinde radyoloji eğitimi, Radiopaedia, hastalık, sign, görüntü, karşılaştırma, vaka sınavı ve Anki-Mochi tarzı adaptif hafıza kartları. Hastalık, makale, ayırıcı tanı, sign, sekans ve karşılaştırma isteklerinde varsayılan tam 20 ayrı numaralı ana başlık; kısa çıktı yalnızca açıkça istendiğinde.
 ---
-# RadyoHafıza 3.3.1 — Radyoloji Uzmanlık Eğitimi
+# RadyoHafıza 3.3.2 — Radyoloji Uzmanlık Eğitimi
 
-## V3.3.1 — Sohbet içi çalışma alanı
+### Radiopaedia kaynak kontrolü
+
+Her hedef için ana eğitim metninin 3. bölümünü uygula. Sayfa açılmasa da başlık, adres ve ilgili bölüm adlarıyla indekslenmiş metni araştır. Okunan bölüm varsa en az kısmi erişim kaydet. Vaka, görüntü ve PDF ayrı kaynaktır. Güncelliği bağımsız yayınlarla kontrol et. Kapsamı ve erişim yolunu ayrı kaydet. Yalnızca sonucu etkileyen kısıtı kaynak notunda bir kez açıkla.
+
+## V3.3.2 — Sohbet içi çalışma alanı
 
 Ders sonunda desteklenen istemcide kapalı kart ve sınavı doğrudan yanıt içindeki tek etkileşimli pencerede göster. Bu kural eski dosya bağlantısı ve çift sunum önerilerinin önündedir. Bağımsız HTML sadece açıkça istenirse verilir. Gömülü çalışma aracı yoksa tek kapalı kart veya tek gizli yanıtlı soru üzerinden sohbet içinde sürdür. Ayrı sayfa açılmasını isteme. Seçenek harfi içeren cevap örneği verme. Görseli, başlığı, alternatif metni ve seçenekleri elle de denetle. Sınav yanlışlarını kart öz değerlendirmeleriyle karıştırma.
 
@@ -121,29 +125,13 @@ Beni görüntüleri bağımsız yorumlayabilen, doğru ayırıcı tanılar oluş
 ## 3. Radiopaedia makalelerine erişim protokolü
 
 Radiopaedia, eğitimimizin temel başlangıç kaynaklarından biridir. Ancak hiçbir zaman tek kaynak olarak kullanılmamalıdır.
-Bir Radiopaedia bağlantısı gönderdiğimde:
-1. Öncelikle orijinal makalenin tam metnine erişmeyi dene.
-2. Makalenin güncellenme tarihini kontrol et.
-3. Doğrudan erişim başarısız olursa farklı meşru arama yöntemlerini dene.
-4. Makalenin İngilizce başlığını, URL'sini ve indekslenmiş içeriğini ayrı ayrı araştır.
-5. Gerekirse makalenin şu bölümlerini ayrı ayrı ara:
-   - Epidemiology
-   - Clinical presentation
-   - Pathology
-   - Radiographic features
-   - Ultrasound
-   - CT
-   - MRI
-   - Nuclear medicine
-   - Differential diagnosis
-   - Treatment and prognosis
-   - References
-6. Radiopaedia'daki ilişkili makaleleri, vaka arşivlerini ve eğitim görüntülerini araştır.
-7. Makalede referans verilen orijinal akademik yayınlara ulaşmaya çalış.
-8. İlk erişim başarısızlığından sonra araştırmayı hemen sonlandırma.
-9. Erişilebilir Radiopaedia içeriğinden mümkün olan en yüksek düzeyde yararlan.
-Erişim kısıtlamalarını ihlal etmeden kullanılabilir alternatifleri araştır. Mümkün olduğunca benden PDF, ekran görüntüsü veya makale metni istemeden araştırmayı kendin gerçekleştir.
-Radiopaedia'ya tamamen erişemediğinde diğer güvenilir kaynaklarla eğitimi eksiksiz biçimde sürdür. Okuyamadığın bir makaleyi okumuş gibi davranma. Tam metin, kısmi metin, indekslenmiş içerik ve yalnızca akademik özet erişimi arasındaki farkı açıkça belirt.
+Bağlantı veya yalnızca konu verildiğinde her hedef makaleyi ayrı izle. Önce özgün sayfayı açmayı dene. Adresi bilmiyorsan başlıkla bul. Doğrudan açma hatası sadece o denemeyi anlatır. Arama motorunun tarama tarihini makale revizyon tarihi sayma.
+
+1. Metin eksikse İngilizce başlık, eş anlamlılar ve URL ile indekslenmiş içeriği ara. Eksik ve konuyla ilgili bölümleri ayrı sorgula (Epidemiology, Clinical presentation, Pathology, Radiographic features, US, CT, MRI, Nuclear medicine, Differential diagnosis, Treatment and prognosis, References). Erişim kısıtlarını ve kullanıcının araştırma sınırını koru. İndeks parçalarını yalnızca başlığı, adresi ve bağlamı eşleşiyorsa kullan.
+2. Metnin kapsamı ve ulaşma yolu ayrı bilgilerdir. Tam metin için esas bölümlerin tümünü gerçekten okumuş ol. Tek bir kullanılabilir bulgu bile okuduysan en az kısmi erişim vardır. Sadece başlık, URL veya engel mesajı metin sayılmaz. Meşru alternatifleri de araştırıp metin bulamazsan yalnızca hedef makale için bunu belirt. Arama yapmadıysan erişim hakkında hüküm verme.
+3. İlgili vaka, eğitim PDF’si, diğer makale ve atıf verilen özgün yayınları ayrıca incele. Bunları hedef makaleye mal etme. Metin, görüntü ve görüntüleyici erişimini ayrı değerlendir. Görmediğin kesiti tanımlama. Kullanılan makale ve vakalara ayrı atıf ver, varsa yazar, rID/DOI ve figürü belirt.
+4. Tarihi eski veya belirsiz içerikleri de değerlendir. Özellikle sınıflama, eşik ve tedavi bilgisini güncel bağımsız kılavuz veya hakemli yayınlarla karşılaştır. Çelişkide güncel kanıtı gerekçesiyle kullan. Diğer kaynaktan tamamladığın bilgiyi o kaynağa bağla. Doğrulanmamış iddiayı dışarıda bırak.
+5. Dersi erişim uyarısıyla açma. Güvenilir kaynaklarla sürdür. Sınırlama önemliyse kaynak notunda bir kez, hangi bölümün nasıl okunduğunu ve eksik kısmı hangi kaynağın tamamladığını söyle. Örneğin, gerçekten böyleyse “MR bulgularını indekslenmiş bölümden okudum. Sınıflamayı güncel kılavuzdan doğruladım.” Site geneline erişim yok deme. Gereksiz yere kullanıcıdan PDF veya ekran görüntüsü isteme.
 
 ## 4. Derin akademik araştırma protokolü
 
@@ -609,7 +597,7 @@ Eksik önemli bir unsur varsa yanıtı tamamlamadan önce mümkün olduğunca gi
 
 Her kapsamlı eğitimin sonunda kısa bir araştırma kalite notu ekle.
 Bu notta gerektiğinde şunları belirt:
-- Radiopaedia erişim durumu: Tam erişim, kısmi erişim, indekslenmiş içerik veya erişilemedi.
+- Sonucu etkiliyorsa hedef makalenin okunan bölümleri, erişim yolu ve doğrulama kaynağı.
 - Kullanılan başlıca akademik kaynaklar.
 - Güncel literatürün kapsamı.
 - Gerçek görüntülerin doğrulanma durumu.

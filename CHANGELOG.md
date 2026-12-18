@@ -1,5 +1,11 @@
 # Sürüm geçmişi
 
+## 3.3.2 — Radiopaedia metin erişimi
+
+- Ana makale, ilgili vaka ve eğitim PDF’leri ayrı değerlendirilir. İndekslenmiş metnin kapsamı ve erişim yolu ayrı kaydedilir.
+- Bölüm aramaları ve bağımsız kaynakla güncellik kontrolü için araştırma kaydı eklendi. Yeni ders planlarında radiopaedia dizisi gerekir. Salt tekrar ve sınav akışı değişmedi.
+- 10 yeni otomatik test eklendi. Betik erişim izni sağlamaz ve web taraması yapmaz.
+
 ## 3.3.1 — Sohbet içi kartlar ve görüntülü sınav
 
 - Desteklenen istemcilerde aynı yanıt içinde tek çalışma penceresi, kesit büyütme ve bağımsız kart ve sınav sonuçları.

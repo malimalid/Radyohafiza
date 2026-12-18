@@ -1,6 +1,6 @@
 # RadyoHafıza
 
-**Sürüm 3.3.1** — Türkçe uzmanlık düzeyinde radyoloji eğitimi ve adaptif hafıza sistemi. GitHub üzerinden ücretsiz indirme. Yapay zekâ platformlarının kendi kullanım koşulları ve ücretleri ayrıca geçerlidir.
+**Sürüm 3.3.2** — Türkçe uzmanlık düzeyinde radyoloji eğitimi ve adaptif hafıza sistemi. GitHub üzerinden ücretsiz indirme. Yapay zekâ platformlarının kendi kullanım koşulları ve ücretleri ayrıca geçerlidir.
 
 ## Özellikler
 - Hastalık, makale, ayırıcı tanı, sign, sekans ve karşılaştırmada varsayılan tam 20 ayrı numaralı başlık; yalnız açık kısa/dar kapsam isteğinde odaklı ders.
@@ -79,3 +79,7 @@ Paket dizininde Python 3 ile denetim ve test komutları aşağıdadır. Pillow g
 python3 -B skills/radyohafiza-egitimi/scripts/rh.py start
 python3 -B skills/radyohafiza-egitimi/scripts/test_rh.py
 ```
+
+## Radiopaedia araştırması
+
+Yeni tam ve odaklı derslerde okunan metnin kapsamı, erişim yolu ve bağımsız doğrulama ayrı kaydedilir. Önceki planları yeniden üretirken uygulama kılavuzundaki radiopaedia dizisini gerçek araştırma sonuçlarıyla doldurun. Denetleyici kendisi internete bağlanmaz.

@@ -4,7 +4,7 @@ Türkçe, uzmanlık düzeyinde radyoloji eğitimi ve adaptif hafıza eklentisi. 
 
 *English summary: RadyoHafıza is a Turkish-language radiology teaching plugin for residents. Send a disease name, sign, sequence, classification or article link and Claude builds a full lesson with verified real images, labelled diagrams, differential diagnosis, case quizzes and spaced-repetition flashcards kept in the user's own private archive.*
 
-V3.3.1: Tam 20 başlık, altı aşamalı kanıt ve teslim denetimi. Sohbet içi çalışma alanı veya tek kart/tek soru sohbet akışı; erişim ve doğrulama sınırları açıkça bildirilir.
+V3.3.2: Tam 20 başlık, altı aşamalı kanıt ve teslim denetimi. Sohbet içi çalışma alanı veya tek kart/tek soru sohbet akışı; erişim ve doğrulama sınırları açıkça bildirilir.
 
 V3.2.8: Görüntü yorumlamaya uygun sınavlarda yeni görüntüler hedeflenir. Geçmiş konuların bağımsız envanteri, önceki sorular ve gerçek sınav yanlışları karma sınavı yönlendirir; kartların öz değerlendirmeleri ve vadeleri sınav seçimini etkilemez.
 
@@ -56,3 +56,7 @@ Paket dizininde Python 3 ile denetim ve test komutları aşağıdadır. Pillow g
 python3 -B skills/radyohafiza-egitimi/scripts/rh.py start
 python3 -B skills/radyohafiza-egitimi/scripts/test_rh.py
 ```
+
+## Radiopaedia araştırması
+
+Yeni tam ve odaklı derslerde okunan metnin kapsamı, erişim yolu ve bağımsız doğrulama ayrı kaydedilir. Önceki planları yeniden üretirken uygulama kılavuzundaki radiopaedia dizisini gerçek araştırma sonuçlarıyla doldurun. Denetleyici kendisi internete bağlanmaz.
