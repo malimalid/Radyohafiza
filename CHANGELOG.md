@@ -1,5 +1,11 @@
 # Sürüm geçmişi
 
+## 3.3.1 — Sohbet içi kartlar ve görüntülü sınav
+
+- Desteklenen istemcilerde aynı yanıt içinde tek çalışma penceresi, kesit büyütme ve bağımsız kart ve sınav sonuçları.
+- Yerel başlatma, ders ve görsel bütünlük denetimi, Türkçe yanıt ipucu kontrolleri ve 36 otomatik test.
+- Kişisel öğrenme kayıtlarını içermeyen ortak paket. GitHub sürümünde mevcut Claude ve Codex kurulum yapısı korundu.
+
 ## 3.2.13 — Tam 20 başlık ve kanıta dayalı uygulama denetimi
 - Hastalık, makale, ayırıcı tanı, sign, sekans ve karşılaştırma isteklerinde 1–20 ayrı başlık zorunlu varsayılan; açık kısa/dar kapsam ve salt kart, sınav, tekrar veya yönetim istekleri istisna. Başlıklar teslim öncesi ayrı ayrı sayılır.
 - V3.2.12 altı aşamalı uygulama denetimi: gerçek akademik araştırma, panel doğrulama, bilimsel kapsam, çalışma alanı, kayıt ve son kontrol. V3.2.11 teslim yaklaşımı ve yerleşik etkileşim yoksa taşınabilir HTML çalışma ekranı eklendi.

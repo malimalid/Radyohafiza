@@ -4,7 +4,7 @@ Türkçe, uzmanlık düzeyinde radyoloji eğitimi ve adaptif hafıza eklentisi. 
 
 *English summary: RadyoHafıza is a Turkish-language radiology teaching plugin for residents. Send a disease name, sign, sequence, classification or article link and Claude builds a full lesson with verified real images, labelled diagrams, differential diagnosis, case quizzes and spaced-repetition flashcards kept in the user's own private archive.*
 
-V3.2.13: Tam 20 başlık, altı aşamalı kanıt ve teslim denetimi. Yerleşik etkileşim yoksa uygun araçlarla HTML çalışma ekranı veya tek kart/tek soru sohbet akışı; erişim ve doğrulama sınırları açıkça bildirilir.
+V3.3.1: Tam 20 başlık, altı aşamalı kanıt ve teslim denetimi. Sohbet içi çalışma alanı veya tek kart/tek soru sohbet akışı; erişim ve doğrulama sınırları açıkça bildirilir.
 
 V3.2.8: Görüntü yorumlamaya uygun sınavlarda yeni görüntüler hedeflenir. Geçmiş konuların bağımsız envanteri, önceki sorular ve gerçek sınav yanlışları karma sınavı yönlendirir; kartların öz değerlendirmeleri ve vadeleri sınav seçimini etkilemez.
 
@@ -45,3 +45,14 @@ Eğitim amaçlıdır; klinik karar, tanı veya uzman değerlendirmesinin yerini 
 Ücretsiz kişisel ve eğitim amaçlı kullanım. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın. Gizlilik: [PRIVACY.md](PRIVACY.md). Destek ve geri bildirim: https://github.com/malimalid/Radyohafiza/issues
 
 Kaynak ve sürüm geçmişi: https://github.com/malimalid/Radyohafiza
+
+## Çalışma alanı ve denetim
+
+Sınav seçimi kilitlenir. Gerekçe ve kaynak yanıt verildikten sonra açılır. Kartlar çevrilene kadar yanıt gizlidir. Kullanıcı ayrıca isterse bağımsız HTML üretilebilir. Sonuç gösterimi kişisel arşive otomatik kayıt anlamına gelmez.
+
+Paket dizininde Python 3 ile denetim ve test komutları aşağıdadır. Pillow görüntü çözümleme ve gerektiğinde sıkıştırma sağlar. İstemci betiği kendi başına başlatmaz. Kullanılan asistanın yerel araç desteği gerekir.
+
+```sh
+python3 -B skills/radyohafiza-egitimi/scripts/rh.py start
+python3 -B skills/radyohafiza-egitimi/scripts/test_rh.py
+```

@@ -2,7 +2,7 @@
 name: radyohafiza-gorsel
 description: RadyoHafıza 3.2.9 zorunlu tamamlayıcı görsel eğitim becerisi. Her hastalık adı, Radiopaedia bağlantısı, radyoloji dersi, sign, sekans, ayırıcı tanı ve görüntülü vaka sınavında radyohafiza-egitimi ana becerisiyle birlikte uygula. Gerçek radyolojik görseller ve özgün öğretici görseller, özellikle spesifik radyolojik sign'lar.
 ---
-# RadyoHafıza 3.2.13 — Görsel ağırlıklı uzmanlık eğitimi
+# RadyoHafıza 3.3.1 — Görsel ağırlıklı uzmanlık eğitimi
 
 Görsel protokol V3.2.4 ve görüntülü sınav kuralları V3.2.8 korunur. V3.2.13'te ana `radyohafiza-egitimi` becerisindeki 20 ayrı numaralı başlık ve altı aşamalı uygulama protokolü önceliklidir. Ayırıcı tanı, sign, sekans ve karşılaştırma da açık kısaltma isteği yoksa tam ders başlatır.
 

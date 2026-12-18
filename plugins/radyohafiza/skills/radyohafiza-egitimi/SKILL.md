@@ -2,7 +2,13 @@
 name: radyohafiza-egitimi
 description: Türkçe uzmanlık düzeyinde radyoloji eğitimi, Radiopaedia, hastalık, sign, görüntü, karşılaştırma, vaka sınavı ve Anki-Mochi tarzı adaptif hafıza kartları. Hastalık, makale, ayırıcı tanı, sign, sekans ve karşılaştırma isteklerinde varsayılan tam 20 ayrı numaralı ana başlık; kısa çıktı yalnızca açıkça istendiğinde.
 ---
-# RadyoHafıza 3.2.13 — Radyoloji Uzmanlık Eğitimi
+# RadyoHafıza 3.3.1 — Radyoloji Uzmanlık Eğitimi
+
+## V3.3.1 — Sohbet içi çalışma alanı
+
+Ders sonunda desteklenen istemcide kapalı kart ve sınavı doğrudan yanıt içindeki tek etkileşimli pencerede göster. Bu kural eski dosya bağlantısı ve çift sunum önerilerinin önündedir. Bağımsız HTML sadece açıkça istenirse verilir. Gömülü çalışma aracı yoksa tek kapalı kart veya tek gizli yanıtlı soru üzerinden sohbet içinde sürdür. Ayrı sayfa açılmasını isteme. Seçenek harfi içeren cevap örneği verme. Görseli, başlığı, alternatif metni ve seçenekleri elle de denetle. Sınav yanlışlarını kart öz değerlendirmeleriyle karıştırma.
+
+Yeni eğitim ve çalışma alanı için [üretim kılavuzu](references/uygulama.md) ile [doğrulayıcıyı](scripts/rh.py) kullan.
 
 Bilimsel ders protokolü V3.2.3, görsel protokol V3.2.4 ve karma sınav kuralları V3.2.8 korunur. V3.2.13 kapsam önceliği ve altı aşamalı uygulama denetimi her bilimsel eğitimde geçerlidir.
 
@@ -53,7 +59,7 @@ Her bilimsel eğitimde aşağıdaki sırayı uygula. Bir kapıyı geçtiğini s�
 - Eğitim isteğini ve açık modül tercihlerini ayır. Tam eğitimde 20. başlıkta kapalı kartlar ve gerçekten sunulan 5–10 soruluk sınav; eski konu seçimi V3.2.8'e göre, beş soruda yeterli geçmiş varsa iki eski konu. Salt yönetim, kayıt, puanlama, devam ve protokol denetiminde yeni ders veya kayıt döngüsü başlatma. Eski en çok 3 (açık kısa soruda en çok 1) ve yeni 5 kartı yinelenmeyi önleyerek hazırla.
 - Her iki öğrenme alanını bağımsız doğrula: kart arşivi ve konu/sınav arşivi. Claude'da izinli özel artifact içindeki ayrı koleksiyonları, ChatGPT'de yalnız kullanıcının açıkça yetkilendirdiği özel hedefleri ve [arşiv yönergesini](references/arsiv.md) kullan. Bir alanın erişilememesi diğerini veya dersi durdurmasın. Yalnız doğrulanmış kayıtlara dayan, erişim/izin yoksa kalıcı kayıt uydurma. Yeni soru seti veya gösterim geçmişi gerçek sonuç değildir; gerçek cevaplar ve olay kimliği varsa kullanıcı kaydetmeyi seçtiğinde yalnız bağımsız sınav alanına yaz. Yazımı yeniden okuyarak doğrula. Kayıtları, kimlikleri veya kişisel arşiv bağlantılarını GitHub'a yazma.
 - Kartın cevabı çevirmeden görünmesin. Tek soru, 4–5 seçenek, cevap kilidi, anında gerekçe, isteğe bağlı güven, sonraki soru ve mevcut üç sonuç işlemi korunur. Görüntü yorumlamaya uygun 5 soruda 3 görsel hedefle; en az iki yeni doğrulanmış gerçek vaka görselini araştır, alternatifler tükenirse sentetik şema ve sonrasında metin senaryosu. Tanı ve kaynak cevap öncesinde gizlenir; sonrası kaynak ve gerekçe gösterilir.
-- Yerleşik etkileşim yoksa ve dosya üretimi destekleniyorsa [çalışma ekranı şablonunu](references/calisma-ekrani.md) gerçek ders verileriyle doldur, doğrula ve tek HTML dosyası sun. Özel arşiv verilerini topluca dışarı aktarma. Bu da mümkün değilse ilk kapalı kartı ve sınavın 1/N sorusunu ayrı sohbet akışında göster; kullanıcı cevapladıkça sırayla ilerle. Arayüzde görülmeyen tıklamaları, sonuçları veya performansı kaydedilmiş sayma. Çalıştırılmamış arayüz testini doğrulanmış diye sunma.
+- Önce sohbet içi pencereyi kullan. Yerleşik etkileşim yoksa tek soru veya kapalı kart akışına geç. Açıkça istenen bağımsız dosya için [şablonu](references/calisma-ekrani.md) kullan.
 - Bu ek herkese açık dağıtım ve V3.2.8 kayıt şemalarının gizlilik önceliğini değiştirmez. Kalıcı ortak paket değişikliğini yalnız yetkili bakımcı yapabilir.
 
 ## Uygulama önceliği: V3.0, 19. ve 20. bölümler
